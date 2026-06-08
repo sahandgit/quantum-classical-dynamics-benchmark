@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "QCLE vs PBME Tully Comparison"
+message: "If you use this research software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Nikzat
+    given-names: Sahand
+    email: sahandnikzat@gmail.com
+version: 0.1.0
+date-released: 2026-06-05
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/qcle-vs-pbme"
+abstract: "Numerical comparison of TDSE, grid-QCLE, and PBME dynamics for the one-dimensional Tully dual avoided crossing model."

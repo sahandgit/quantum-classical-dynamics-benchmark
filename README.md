@@ -768,7 +768,7 @@ CITATION.cff
 
 This project is released under the MIT License. See `LICENSE` for details.
 
-Only keep this license if you are allowed to release the full code under MIT. If the code includes contributions owned by collaborators, a supervisor, a university, or another project, confirm permission before publishing.
+Only keep this license if you are allowed to release the full code under MIT. The code is worked in the University of Toronto, Chemical physics theoretical laboratory. The work is produced by Sahand Nikzat under supervision of Jeremy Schofield.
 
 ---
 
